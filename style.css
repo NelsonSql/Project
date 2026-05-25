@@ -1,0 +1,123 @@
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #1a1430 ;
+      color: #fff;
+    }
+
+    /* Navbar */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: transparent;
+      border: 2px solid red;
+    }
+
+    header .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #9a6bff;
+      border: 2px solid red;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+      border: 2px solid red;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #ddd;
+      font-size: 15px;
+      border: 2px solid red;
+    }
+
+    nav ul li a:hover {
+      color: #9a6bff;
+    
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 60px;
+      border: 2px solid red;
+    }
+
+    .hero-text {
+      max-width: 500px;
+      border: 2px solid red;
+    }
+
+    .hero-text h1 {
+      font-size: 40px;
+      margin-bottom: 20px;
+   
+    }
+
+    .hero-text p {
+      color: #aaa;
+      line-height: 1.6;
+
+    }
+
+    .hero-text ul {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+      
+    }
+
+    .hero-text ul li {
+      margin-bottom: 10px;
+      position: relative;
+      padding-left: 20px;
+     
+    }
+
+    .hero-text ul li::before {
+      content: "✔";
+      color: #9a6bff;
+      position: absolute;
+      left: 0;
+     
+    }
+
+    .hero-text .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      margin-top: 20px;
+      background-color: #9a6bff;
+      color: #fff;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      border: 2px solid red;
+    }
+
+    .hero-text .btn:hover {
+      background-color: #7c52d6;
+      border: 2px solid red;
+    }
+
+    /* Hero Image */
+    .hero-img {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      border: 2px solid red;
+    }
+
+    .hero-img img {
+      max-width: 450px;
+      border: 2px solid red;
+    }

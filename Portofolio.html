@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="portofolio.css">
+  <title>Portofolio Naelson</title>
+</head>
+<body>
+ 
+  <header>
+    <div class="logo">Naelson</div>
+    <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="Portofolio.html">Portfolio</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html">Logout</a></li>
+    </ul>
+</body>
+
+</nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text reveal">
+      <h1>Portofolio Coding</h1>
+      <p>
+        Halo, saya Naelson dari kelas 8H. Saya sedang belajar coding HTML, CSS, dan JavaScript.
+        Ini adalah hasil projek yang saya buat selama belajar.
+      </p>
+
+      <ul>
+        <li> Belajar HTML & CSS</li>
+        <li> Membuat tampilan website</li>
+        <li> Mencoba fitur JavaScript (slider)</li>
+      </ul>
+    </div>
+
+    <div class="hero-img">
+  <div class="slider">
+    <div class="slide-container" id="slides">
+        <div class="slide">
+            <img src="Screenshot 2026-05-05 071408.png"
+                alt="Project 1">
+        </div>
+        <div class="slide">
+            <img src="Screenshot 2026-05-05 071633.png"
+                alt="Project 2">
+        </div>
+        <div class="slide">
+            <img src="Screenshot 2026-05-05 071826.png"
+                alt="Project 3">
+        </div>
+    </div>
+
+    <button id="prev" class="btn">◀</button>
+      <button id="next" class="btn">▶</button>
+  </div>
+</div>
+  </section>
+
+  <section style="padding: 50px;">
+    <h2>📂 Projek Saya</h2>
+
+    <div style="margin-top: 20px;">
+      <h3>1. Landing Page Website</h3>
+      <p>Membuat tampilan website dengan HTML dan CSS.</p>
+    </div>
+
+    <div style="margin-top: 20px;">
+      <h3>2. Slider Gambar</h3>
+      <p>Membuat slider menggunakan JavaScript (next & prev).</p>
+    </div>
+
+  </section>
+
+</body>
+
+<script>
+        let posisi = 0; // 0 = slide pertama
+        const slides = document.getElementById("slides");
+
+        document.getElementById("next").onclick = function () {
+            if (posisi === 0) {
+                slides.style.transform = "translateX(-100%)";
+                posisi = 1;
+            } else if (posisi === 1) {
+                slides.style.transform = "translateX(-200%)";
+                posisi = 2;
+            } else {
+                slides.style.transform = "translateX(0)";
+                posisi = 0;
+            }
+        };
+
+        document.getElementById("prev").onclick = function () {
+            if (posisi === 0) {
+                slides.style.transform = "translateX(-200%)";
+                posisi = 2;
+            } else if (posisi === 1) {
+                slides.style.transform = "translateX(0)";
+                posisi = 0;
+            } else {
+                slides.style.transform = "translateX(-100%)";
+                posisi = 1;
+            }
+        };
+    </script>
+
+</html>
